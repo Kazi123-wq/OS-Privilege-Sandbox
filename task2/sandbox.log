@@ -1,0 +1,50 @@
+[t=  262.522] === sandbox controller starting, target=test_binaries/well_behaved, time_limit=5s, mem_limit=65536KB ===
+[t=  262.523] supervisor: child pid=641 started
+[t=  262.523] watchdog: armed for 5 s
+[t=  262.523] resource monitor: armed for 65536 KB RSS limit
+[t=  262.523] RESULT: child exited normally, status=0
+[t=  262.523] supervisor: peak RSS observed = 0 KB
+[t=  262.524] === sandbox controller starting, target=test_binaries/loop_forever, time_limit=2s, mem_limit=65536KB ===
+[t=  262.535] supervisor: child pid=645 started
+[t=  262.535] watchdog: armed for 2 s
+[t=  262.535] resource monitor: armed for 65536 KB RSS limit
+[t=  264.536] ENFORCE: time limit of 2 s exceeded -> sending SIGTERM to pid 645
+[t=  265.037] RESULT: child terminated by signal 15 (Terminated) reason: time limit of 2 s exceeded
+[t=  265.037] supervisor: peak RSS observed = 1204 KB
+[t=  269.538] === sandbox controller starting, target=test_binaries/malloc_bomb, time_limit=30s, mem_limit=20480KB ===
+[t=  269.543] supervisor: child pid=650 started
+[t=  269.543] watchdog: armed for 30 s
+[t=  269.543] resource monitor: armed for 20480 KB RSS limit
+[t=  269.844] ENFORCE: memory limit exceeded (22996 KB > 20480 KB) -> sending SIGTERM to pid 650
+[t=  270.344] RESULT: child terminated by signal 15 (Terminated) reason: memory limit exceeded (22996 KB > 20480 KB)
+[t=  270.344] supervisor: peak RSS observed = 22996 KB
+[t=  270.346] === sandbox controller starting, target=test_binaries/ignores_sigterm, time_limit=2s, mem_limit=65536KB ===
+[t=  270.347] supervisor: child pid=654 started
+[t=  270.347] watchdog: armed for 2 s
+[t=  270.347] resource monitor: armed for 65536 KB RSS limit
+[t=  272.349] ENFORCE: time limit of 2 s exceeded -> sending SIGTERM to pid 654
+[t=  272.849] ENFORCE: child still alive after grace period -> SIGKILL pid 654
+[t=  272.851] RESULT: child terminated by signal 9 (Killed) reason: time limit of 2 s exceeded
+[t=  272.851] supervisor: peak RSS observed = 1276 KB
+[t= 3106.229] === sandbox controller starting, target=test_binaries/loop_forever, time_limit=2s, mem_limit=65536KB ===
+[t= 3106.229] supervisor: child pid=27511 started
+[t= 3106.229] watchdog: armed for 2 s
+[t= 3106.229] resource monitor: armed for 65536 KB RSS limit
+[t= 3108.403] ENFORCE: time limit of 2 s exceeded -> sending SIGTERM to pid 27511
+[t= 3108.928] RESULT: child terminated by signal 15 (Terminated) reason: time limit of 2 s exceeded
+[t= 3108.928] supervisor: peak RSS observed = 1340 KB
+[t= 3193.194] === sandbox controller starting, target=test_binaries/ignores_sigterm, time_limit=2s, mem_limit=65536KB ===
+[t= 3193.194] supervisor: child pid=28205 started
+[t= 3193.195] watchdog: armed for 2 s
+[t= 3193.195] resource monitor: armed for 65536 KB RSS limit
+[t= 3195.606] ENFORCE: time limit of 2 s exceeded -> sending SIGTERM to pid 28205
+[t= 3196.107] ENFORCE: child still alive after grace period -> SIGKILL pid 28205
+[t= 3196.130] RESULT: child terminated by signal 9 (Killed) reason: time limit of 2 s exceeded
+[t= 3196.130] supervisor: peak RSS observed = 1436 KB
+[t= 3254.191] === sandbox controller starting, target=test_binaries/malloc_bomb, time_limit=30s, mem_limit=20480KB ===
+[t= 3254.191] supervisor: child pid=28696 started
+[t= 3254.191] watchdog: armed for 30 s
+[t= 3254.191] resource monitor: armed for 20480 KB RSS limit
+[t= 3254.494] ENFORCE: memory limit exceeded (23052 KB > 20480 KB) -> sending SIGTERM to pid 28696
+[t= 3255.054] RESULT: child terminated by signal 15 (Terminated) reason: memory limit exceeded (23052 KB > 20480 KB)
+[t= 3255.056] supervisor: peak RSS observed = 23052 KB

@@ -1,0 +1,52 @@
+
+[backend] started pid=580, socket fd=5, shm=/authshm_579
+[backend] startup getresuid() -> real=0 effective=0 saved=0
+[backend] startup /proc/self/status -> Uid:	0	0	0	0
+[backend] after setresuid getresuid() -> real=0 effective=0 saved=0
+[backend] after setresuid /proc/self/status -> Uid:	0	0	0	0
+[backend] privilege drop verified: euid==uid==0
+[backend] peer credentials: pid=579 uid=0 gid=0
+[backend] validation request for user 'alice'
+[backend] result for 'alice': AUTHENTICATED
+
+[backend] started pid=585, socket fd=5, shm=/authshm_584
+[backend] startup getresuid() -> real=0 effective=0 saved=0
+[backend] startup /proc/self/status -> Uid:	0	0	0	0
+[backend] after setresuid getresuid() -> real=0 effective=0 saved=0
+[backend] after setresuid /proc/self/status -> Uid:	0	0	0	0
+[backend] privilege drop verified: euid==uid==0
+[backend] peer credentials: pid=584 uid=0 gid=0
+[backend] validation request for user 'alice'
+[backend] result for 'alice': DENIED
+
+[backend] started pid=588, socket fd=5, shm=/authshm_587
+[backend] startup getresuid() -> real=0 effective=0 saved=0
+[backend] startup /proc/self/status -> Uid:	0	0	0	0
+[backend] after setresuid getresuid() -> real=0 effective=0 saved=0
+[backend] after setresuid /proc/self/status -> Uid:	0	0	0	0
+[backend] privilege drop verified: euid==uid==0
+[backend] peer credentials: pid=587 uid=0 gid=0
+[backend] validation request for user 'bob'
+[backend] no such user in shadow.db
+[backend] result for 'bob': DENIED
+[backend] rejected: bad argv count (1)
+
+[backend] started pid=23668, socket fd=5, shm=/authshm_23481
+[backend] startup getresuid() -> real=1000 effective=1000 saved=1000
+[backend] startup /proc/self/status -> Uid:	1000	1000	1000	1000
+[backend] after setresuid getresuid() -> real=1000 effective=1000 saved=1000
+[backend] after setresuid /proc/self/status -> Uid:	1000	1000	1000	1000
+[backend] privilege drop verified: euid==uid==1000
+[backend] peer credentials: pid=23481 uid=1000 gid=1000
+[backend] validation request for user 'alice'
+[backend] result for 'alice': DENIED
+
+[backend] started pid=23946, socket fd=5, shm=/authshm_23817
+[backend] startup getresuid() -> real=1000 effective=1000 saved=1000
+[backend] startup /proc/self/status -> Uid:	1000	1000	1000	1000
+[backend] after setresuid getresuid() -> real=1000 effective=1000 saved=1000
+[backend] after setresuid /proc/self/status -> Uid:	1000	1000	1000	1000
+[backend] privilege drop verified: euid==uid==1000
+[backend] peer credentials: pid=23817 uid=1000 gid=1000
+[backend] validation request for user 'alice'
+[backend] result for 'alice': AUTHENTICATED
